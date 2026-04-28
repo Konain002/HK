@@ -1,0 +1,51 @@
+text,sentiment
+I love this product,Positive
+This is amazing,Positive
+Very good experience,Positive
+I am extremely happy,Positive
+Absolutely fantastic service,Positive
+Worst experience ever,Negative
+I hate this app,Negative
+Very disappointing,Negative
+Not good at all,Negative
+Terrible performance,Negative
+It's okay,Neutral
+Nothing special,Neutral
+Average experience,Neutral
+Not bad,Neutral
+Just fine,Neutral
+I love the design but hate performance,Mixed
+Good but expensive,Mixed
+Nice features but slow,Mixed
+Great idea but poor execution,Mixed
+Happy with service but support is bad,Mixed
+The product is good,Positive
+Very nice quality,Positive
+Highly recommended,Positive
+Loved it,Positive
+Works perfectly,Positive
+Bad quality,Negative
+Waste of money,Negative
+Very poor service,Negative
+Not satisfied,Negative
+Horrible experience,Negative
+It is fine,Neutral
+Okay product,Neutral
+Nothing new,Neutral
+Standard quality,Neutral
+Moderate performance,Neutral
+Good but needs improvement,Mixed
+Nice but buggy,Mixed
+Works but slow,Mixed
+Attractive but costly,Mixed
+Useful but complicated,Mixed
+Amazing support,Positive
+Super fast delivery,Positive
+Excellent product,Positive
+Very reliable,Positive
+Perfect quality,Positive
+Worst app ever,Negative
+Crashes all the time,Negative
+Very frustrating,Negative
+Low quality,Negative
+Not worth it,Negative
